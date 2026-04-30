@@ -9,7 +9,7 @@ namespace Avalonia.Skia
     /// <summary>
     /// Custom Skia gpu instance.
     /// </summary>
-    internal interface ISkiaGpu : IPlatformGraphicsContext
+    public interface ISkiaGpu : IPlatformGraphicsContext
     {
         /// <summary>
         /// Gets the platform graphics context.
